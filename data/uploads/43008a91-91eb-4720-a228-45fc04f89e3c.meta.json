@@ -1,0 +1,16 @@
+{
+  "document_id": "43008a91-91eb-4720-a228-45fc04f89e3c",
+  "id": "43008a91-91eb-4720-a228-45fc04f89e3c",
+  "filename": "geothermal.pdf",
+  "file_size": 731,
+  "file_size_bytes": 731,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 1,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:05:02.481493+00:00",
+  "created_at": 1795705502.4815075,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:05:02.910115+00:00"
+}

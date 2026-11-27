@@ -1,0 +1,16 @@
+{
+  "document_id": "8a2aab55-113f-41ef-b290-56632e06c750",
+  "id": "8a2aab55-113f-41ef-b290-56632e06c750",
+  "filename": "chunks_inspection_test.pdf",
+  "file_size": 699,
+  "file_size_bytes": 699,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 1,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:42:36.325405+00:00",
+  "created_at": 1795707756.325418,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:42:36.386569+00:00"
+}

@@ -1,0 +1,109 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 5 0 R 7 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+5 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 4 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 374
+>>
+stream
+BT
+/F1 11 Tf
+50 720 Td
+(Quantum Computing Architecture Report 2026) Tj
+0 -18 Td
+(The Helios-9 processor achieves a quantum volume of 2048 with 127 superconducting qubits) Tj
+0 -18 Td
+(The two-qubit gate fidelity reached 99.85 percent under active cryogenic cooling at 15 millikelvin) Tj
+0 -18 Td
+(The primary error mitigation technique is zero-noise extrapolation ZNE) Tj
+ET
+endstream
+endobj
+7 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 4 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 439
+>>
+stream
+BT
+/F1 11 Tf
+50 720 Td
+(Benchmark Comparisons and Algorithmic Performance) Tj
+0 -18 Td
+(In molecular simulation benchmarks the Helios-9 completed ground-state energy estimation in 42.6 minutes) Tj
+0 -18 Td
+(The classical supercomputing baseline required 14.2 hours on 256 GPU nodes representing a 20x quantum acceleration factor) Tj
+0 -18 Td
+(Total cryostat enclosure footprint is 3.4 square meters with power draw of 12.8 kilowatts) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000119 00000 n 
+0000000168 00000 n 
+0000000238 00000 n 
+0000000370 00000 n 
+0000000795 00000 n 
+0000000927 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1417
+%%EOF

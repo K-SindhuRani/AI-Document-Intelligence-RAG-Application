@@ -1,0 +1,16 @@
+{
+  "document_id": "89441705-e0df-43a7-b05a-888dea08ec81",
+  "id": "89441705-e0df-43a7-b05a-888dea08ec81",
+  "filename": "econ.pdf",
+  "file_size": 716,
+  "file_size_bytes": 716,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 1,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:05:29.295220+00:00",
+  "created_at": 1795705529.295248,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:05:29.785528+00:00"
+}

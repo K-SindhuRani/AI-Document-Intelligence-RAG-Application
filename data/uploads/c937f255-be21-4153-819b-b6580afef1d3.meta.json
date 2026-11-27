@@ -1,0 +1,9 @@
+{
+  "document_id": "c937f255-be21-4153-819b-b6580afef1d3",
+  "indexing_status": "indexed",
+  "indexed_chunks": 5,
+  "total_chunks": 5,
+  "total_pages": 1,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:09:59.064165+00:00"
+}

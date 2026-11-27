@@ -1,0 +1,16 @@
+{
+  "document_id": "518656d3-dbfa-4a0d-bfb8-135a44d57ee5",
+  "id": "518656d3-dbfa-4a0d-bfb8-135a44d57ee5",
+  "filename": "medicine_ai.pdf",
+  "file_size": 757,
+  "file_size_bytes": 757,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 1,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:05:28.374236+00:00",
+  "created_at": 1795705528.3742836,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:05:28.620583+00:00"
+}

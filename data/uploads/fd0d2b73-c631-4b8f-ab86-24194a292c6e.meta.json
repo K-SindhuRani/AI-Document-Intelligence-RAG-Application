@@ -1,0 +1,16 @@
+{
+  "document_id": "fd0d2b73-c631-4b8f-ab86-24194a292c6e",
+  "id": "fd0d2b73-c631-4b8f-ab86-24194a292c6e",
+  "filename": "lifecycle_test.pdf",
+  "file_size": 1037,
+  "file_size_bytes": 1037,
+  "total_pages": 2,
+  "total_chunks": 2,
+  "indexed_chunks": 2,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:05:23.948245+00:00",
+  "created_at": 1795705523.9482746,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:05:24.209763+00:00"
+}

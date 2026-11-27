@@ -1,0 +1,16 @@
+{
+  "document_id": "d0ce31bd-87aa-4963-a8ff-07d11a3f6d20",
+  "id": "d0ce31bd-87aa-4963-a8ff-07d11a3f6d20",
+  "filename": "bio.pdf",
+  "file_size": 725,
+  "file_size_bytes": 725,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 1,
+  "extraction_status": "success",
+  "indexing_status": "indexed",
+  "uploaded_at": "2026-11-26T15:42:39.739560+00:00",
+  "created_at": 1795707759.7395792,
+  "embedding_model": "gemini-embedding-2",
+  "indexed_at": "2026-11-26T15:42:39.866437+00:00"
+}

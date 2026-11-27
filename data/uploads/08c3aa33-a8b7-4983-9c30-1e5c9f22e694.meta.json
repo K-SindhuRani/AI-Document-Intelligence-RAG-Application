@@ -1,0 +1,14 @@
+{
+  "document_id": "08c3aa33-a8b7-4983-9c30-1e5c9f22e694",
+  "id": "08c3aa33-a8b7-4983-9c30-1e5c9f22e694",
+  "filename": "test_doc.pdf",
+  "file_size": 713,
+  "file_size_bytes": 713,
+  "total_pages": 1,
+  "total_chunks": 1,
+  "indexed_chunks": 0,
+  "extraction_status": "success",
+  "indexing_status": "ready_to_index",
+  "uploaded_at": "2026-11-26T15:05:26.046527+00:00",
+  "created_at": 1795705526.0465758
+}
