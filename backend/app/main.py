@@ -34,6 +34,23 @@ async def lifespan(app: FastAPI):
     logger.info("Environment: %s", settings.app_env)
     logger.info("Configured Gemini Model: %s", settings.gemini_model)
     logger.info("Gemini API Key configured: %s", settings.is_gemini_configured)
+
+    # Ensure all required storage directories exist (critical on Render free tier
+    # where paths like /tmp/data are created fresh on each container start).
+    for directory in [
+        settings.data_dir,
+        settings.upload_dir,
+        settings.vectorstore_dir,
+        settings.chroma_persist_directory,
+        settings.conversation_db_path.parent,
+        settings.checkpoint_db_path.parent,
+    ]:
+        try:
+            directory.mkdir(parents=True, exist_ok=True)
+            logger.info("Storage directory ready: %s", directory)
+        except Exception as exc:
+            logger.warning("Could not create directory %s: %s", directory, exc)
+
     yield
     logger.info("Shutting down AI Document Intelligence Backend...")
 

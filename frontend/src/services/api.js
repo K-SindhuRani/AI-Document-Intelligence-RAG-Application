@@ -1,9 +1,14 @@
 /**
  * API Client Service for AI Document Intelligence Backend.
- * Communicates with FastAPI backend via Vite reverse-proxy.
+ * In local dev: uses Vite proxy (relative paths, no env var needed).
+ * In production (Render): uses VITE_API_URL env var set at build time.
  */
 
-const API_BASE = '/api/v1';
+// In production VITE_API_URL is injected by Render at build time.
+// In local dev it is undefined, so we fall back to relative paths (Vite proxy handles it).
+const _origin = import.meta.env.VITE_API_URL || '';
+const API_BASE = `${_origin}/api/v1`;
+const HEALTH_BASE = _origin;
 
 async function handleResponse(response) {
   if (!response.ok) {
@@ -41,7 +46,7 @@ async function handleResponse(response) {
 
 // System Health & Diagnostics
 export async function fetchSystemHealth() {
-  const res = await fetch('/health');
+  const res = await fetch(`${HEALTH_BASE}/health`);
   return handleResponse(res);
 }
 
