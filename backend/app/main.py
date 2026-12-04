@@ -6,6 +6,7 @@ and application lifecycle hooks.
 
 from contextlib import asynccontextmanager
 import logging
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -72,11 +73,15 @@ def create_application() -> FastAPI:
         lifespan=lifespan,
     )
 
-    # Enable CORS for frontend integration
+    # Enable CORS for frontend integration (override via ALLOWED_ORIGINS comma-separated env var)
+    raw_origins = os.getenv("ALLOWED_ORIGINS", "*").strip()
+    allowed_origins = [o.strip().rstrip("/") for o in raw_origins.split(",") if o.strip()] or ["*"]
+    is_wildcard = "*" in allowed_origins
+
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=["*"],  # Restrict to frontend origin in production
-        allow_credentials=True,
+        allow_origins=allowed_origins,
+        allow_credentials=not is_wildcard,
         allow_methods=["*"],
         allow_headers=["*"],
     )

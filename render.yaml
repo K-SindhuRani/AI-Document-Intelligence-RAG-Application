@@ -14,15 +14,16 @@ services:
     runtime: python
     plan: free
     rootDir: .
-    buildCommand: pip install -r backend/requirements.txt
-    startCommand: python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    buildCommand: pip install -r backend/requirements-render.txt
+    startCommand: python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.9
       - key: GEMINI_API_KEY
         sync: false          # Set this secret manually in Render dashboard
       - key: GEMINI_MODEL
-        value: gemini-2.5-flash
+        value: gemini-3.5-flash-lite
       - key: GEMINI_EMBEDDING_MODEL
         value: gemini-embedding-2
       - key: EMBEDDING_DIMENSION

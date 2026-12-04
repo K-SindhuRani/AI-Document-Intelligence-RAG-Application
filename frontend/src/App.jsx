@@ -107,16 +107,22 @@ export default function App() {
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6 lg:p-8">
         {healthStatus.status === 'offline' && (
-          <div className="mb-6 p-4 rounded-xl bg-amber-950/40 border border-amber-800/80 text-amber-300 text-xs flex items-center justify-between">
+          <div className="mb-6 p-4 rounded-xl bg-amber-950/40 border border-amber-800/80 text-amber-300 text-xs flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0" />
               <span>
-                Backend server appears offline or unreachable at <code className="font-mono text-amber-200">http://127.0.0.1:8000</code>. Ensure the FastAPI application is running.
+                Backend server is unreachable at{' '}
+                <code className="font-mono text-amber-200">
+                  {import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'}
+                </code>
+                . {import.meta.env.VITE_API_URL
+                  ? 'On Render free tier, the backend sleeps after 15 min of inactivity and takes ~30s to wake up — click Retry Connection in a moment.'
+                  : 'Ensure the FastAPI application is running.'}
               </span>
             </div>
             <button
               onClick={() => { checkHealth(); loadDocuments(); }}
-              className="btn btn-secondary text-xs py-1 px-3 border-amber-700 text-amber-300 hover:bg-amber-900/40"
+              className="btn btn-secondary text-xs py-1 px-3 border-amber-700 text-amber-300 hover:bg-amber-900/40 shrink-0"
             >
               Retry Connection
             </button>

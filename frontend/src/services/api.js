@@ -6,7 +6,9 @@
 
 // In production VITE_API_URL is injected by Render at build time.
 // In local dev it is undefined, so we fall back to relative paths (Vite proxy handles it).
-const _origin = import.meta.env.VITE_API_URL || '';
+const _rawOrigin = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+const _origin =
+  _rawOrigin && !/^https?:\/\//i.test(_rawOrigin) ? `https://${_rawOrigin}` : _rawOrigin;
 const API_BASE = `${_origin}/api/v1`;
 const HEALTH_BASE = _origin;
 

@@ -1,0 +1,28 @@
+# ==============================================================================
+# AI Document Intelligence - Slim Production Dependencies for Render (Free Tier)
+# Direct dependencies only so pip resolves Linux/Python 3.11 wheels cleanly
+# without Windows/Python 3.14 freeze pins or test-only bloat.
+# ==============================================================================
+
+# Google Gemini SDK
+google-genai>=1.0.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+
+# API Server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# LangChain & LangGraph
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+langgraph-checkpoint>=2.0.0
+
+# Vector Database & PDF Extraction
+chromadb>=0.6.0
+pypdf>=5.0.0
