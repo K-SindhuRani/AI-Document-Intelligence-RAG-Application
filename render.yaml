@@ -55,23 +55,25 @@ services:
       - key: CHUNK_OVERLAP
         value: "200"
       - key: RELEVANCE_DISTANCE_THRESHOLD
-        value: "0.75"
+        value: "0.85"
       - key: MAX_CONVERSATION_HISTORY_TURNS
         value: "6"
       - key: MAX_AGENT_RETRIES
         value: "1"
 
-  # ── Frontend: React Static Site ───────────────────────────────────────────────
-  - type: static
+  # ── Frontend: React Static Site ──────────────────────────────────────────────
+  - type: web
     name: ai-doc-intelligence-ui
-    plan: free
+    runtime: static
     rootDir: frontend
     buildCommand: npm install && npm run build
-    staticPublishPath: dist
+    staticPublishPath: ./dist
     envVars:
       - key: VITE_API_URL
-        # Replace with your actual backend service URL after first deploy
-        value: https://ai-doc-intelligence-api.onrender.com
+        fromService:
+          type: web
+          name: ai-doc-intelligence-api
+          property: host
     routes:
       - type: rewrite
         source: /*
